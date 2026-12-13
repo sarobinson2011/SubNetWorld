@@ -1,0 +1,15 @@
+{
+  "arrivals_per_tick": 1,
+  "capacity": 100,
+  "discipline": "fifo",
+  "drop_policy": "drop_arriving",
+  "fabric_return_sha256": "8d906aac760f73f2a5230b098e50038c8ffe7efaf002cdeeede9169e847021cb",
+  "fabric_zip_sha256": "e1adfdeb85af2755fb67d7d29d6551c29f5c35e056dee1cc6ce2b47fce08f9ce",
+  "final_tick": 100,
+  "first_arrival": 1,
+  "gap_start": 20,
+  "last_arrival": 99,
+  "replacement_start": 40,
+  "schema": "subnetworld/0.1.0",
+  "service_budget": 3
+}
